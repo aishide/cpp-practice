@@ -1,7 +1,7 @@
 //Aishi De
 
 //Taking user input
-//Number input 
+//input type: Number 
 
 #include <iostream>
 using namespace std;
