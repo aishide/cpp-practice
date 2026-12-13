@@ -8,7 +8,7 @@ using namespace std;
 
 //main code
 int main() {
-    //Area of a rectangle is length * breadth 
+    //Area of the rectangle is length * breadth 
     
     float length = 2.33;
     float breadth = 5.67;
